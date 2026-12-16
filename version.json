@@ -1,4 +1,4 @@
 {
-  "appstore": { "latest": "1.0.3", "minimum": "1.0.0" },
-  "play": { "latest": "1.0.3", "minimum": "1.0.0" }
+  "appstore": { "latest": "1.0.5", "minimum": "1.0.0" },
+  "play": { "latest": "1.0.5", "minimum": "1.0.0" }
 }
